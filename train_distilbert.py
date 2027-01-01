@@ -56,3 +56,6 @@ for text, expected in CASES:
     right += got == expected
     print(f"expected={expected:8} got={got:8} | {text}")
 print(f"{right}/{len(CASES)} correct")
+
+trainer.save_model('Artifacts_v2/distilbert')
+tok.save_pretrained('Artifacts_v2/distilbert')
